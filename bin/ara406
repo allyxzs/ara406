@@ -1,0 +1,3 @@
+#!/bin/sh
+# ARA 406 Ponte — lançador local (Node 24, tipos apagáveis, zero dependências).
+exec node --experimental-strip-types "$(dirname "$0")/../src/cli.ts" "$@"
