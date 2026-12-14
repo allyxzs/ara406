@@ -1,0 +1,6 @@
+*.ts linguist-language=TypeScript
+*.js linguist-language=JavaScript
+*.md linguist-documentation
+*.svg linguist-generated
+*.gif linguist-generated
+*.png linguist-generated

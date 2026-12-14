@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.ara406-backup/
+*.bak
+.DS_Store

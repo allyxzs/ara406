@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="28" fill="#f3ecdc"/>
+  <rect x="0" y="176" width="240" height="64" fill="#2f6f6a"/>
+  <path d="M0 196 q30 -12 60 0 t60 0 t60 0 t60 0" fill="none" stroke="#f3ecdc" stroke-width="4" opacity="0.7"/>
+  <path d="M0 218 q30 -12 60 0 t60 0 t60 0 t60 0" fill="none" stroke="#f3ecdc" stroke-width="4" opacity="0.45"/>
+  <rect x="18" y="128" width="204" height="14" fill="#b7793c"/>
+  <rect x="18" y="128" width="204" height="4" fill="#8a6a45"/>
+  <g stroke="#3c5a78" stroke-width="7" stroke-linecap="round">
+    <line x1="30" y1="128" x2="30" y2="58"/>
+    <line x1="210" y1="128" x2="210" y2="58"/>
+    <line x1="30" y1="58" x2="210" y2="58"/>
+    <line x1="30" y1="128" x2="90" y2="58"/>
+    <line x1="90" y1="128" x2="30" y2="58"/>
+    <line x1="90" y1="128" x2="150" y2="58"/>
+    <line x1="150" y1="128" x2="90" y2="58"/>
+    <line x1="150" y1="128" x2="210" y2="58"/>
+    <line x1="210" y1="128" x2="150" y2="58"/>
+  </g>
+  <circle cx="30" cy="58" r="8" fill="#e4572e"/>
+  <circle cx="210" cy="58" r="8" fill="#e4572e"/>
+  <text x="120" y="36" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#2b2b26">406</text>
+</svg>
