@@ -584,31 +584,52 @@ export function gerarGraficoSvg(): string {
     valor: plano.ocorrenciasPorRegra[r.id] ?? 0,
   }));
   const maximo = Math.max(1, ...dados.map((d): number => d.valor));
-  const cores = ["#2f6f6a", "#b7793c", "#e4572e", "#3c5a78", "#7a6a53"];
+  // Prancha heliográfica: cópia azul, grade fina, barras hachuradas como
+  // peças cotadas e carimbo de folha no canto — mesma identidade da web.
+  const grade: string[] = [];
+  for (let x = 41; x < 820; x += 41) {
+    grade.push(`<line x1="${x}" y1="0" x2="${x}" y2="460" stroke="rgba(255,255,255,0.07)"/>`);
+  }
+  for (let y = 41; y < 460; y += 41) {
+    grade.push(`<line x1="0" y1="${y}" x2="820" y2="${y}" stroke="rgba(255,255,255,0.07)"/>`);
+  }
   const barras = dados.map((d, i: number): string => {
-    const y = 118 + i * 56;
-    const largura = Math.round((d.valor / maximo) * 430);
+    const y = 116 + i * 52;
+    const largura = Math.round((d.valor / maximo) * 360);
     return [
-      `<text x="48" y="${y + 20}" font-family="monospace" font-size="15" fill="#2b2b26">${escaparXml(d.rotulo)}</text>`,
-      `<rect x="330" y="${y}" width="${largura}" height="26" fill="${cores[i]}"/>`,
-      `<text x="${340 + largura}" y="${y + 20}" font-family="monospace" font-size="16" fill="#2b2b26">${d.valor}</text>`,
+      `<text x="48" y="${y + 17}" font-family="monospace" font-size="14" fill="#ffffff">ESP-0${i + 1} ${escaparXml(d.rotulo)}</text>`,
+      `<line x1="330" y1="${y - 8}" x2="330" y2="${y + 32}" stroke="rgba(255,255,255,0.45)" stroke-dasharray="3 3"/>`,
+      `<rect x="330" y="${y}" width="${Math.max(largura, 2)}" height="24" fill="url(#hachura)" stroke="#ffffff" stroke-width="1.6"/>`,
+      `<text x="${342 + largura}" y="${y + 18}" font-family="monospace" font-size="16" fill="#ffd166">${d.valor}</text>`,
     ].join("\n");
   }).join("\n");
-  // Andaime: diagonais de aço sobre as barras, como treliça de ponte.
-  const trelica: string[] = [];
-  for (let x = 48; x < 760; x += 64) {
-    trelica.push(`<line x1="${x}" y1="86" x2="${x + 64}" y2="54" stroke="#3c5a78" stroke-width="3"/>`);
-    trelica.push(`<line x1="${x}" y1="54" x2="${x + 64}" y2="86" stroke="#3c5a78" stroke-width="3"/>`);
-  }
   return [
     `<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">`,
-    `<rect width="820" height="460" fill="#f3ecdc"/>`,
-    `<rect x="0" y="86" width="820" height="8" fill="#8a6a45"/>`,
-    `<rect x="0" y="46" width="820" height="8" fill="#8a6a45"/>`,
-    ...trelica,
-    `<text x="48" y="36" font-family="Georgia, serif" font-size="24" fill="#2b2b26">ARA 406 Ponte — ocorrências no exemplo embutido</text>`,
+    `<defs>`,
+    `<pattern id="hachura" width="8" height="8" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">` +
+      `<rect width="8" height="8" fill="rgba(255,255,255,0.10)"/>` +
+      `<line x1="0" y1="0" x2="0" y2="8" stroke="rgba(255,255,255,0.75)" stroke-width="1.6"/></pattern>`,
+    `<marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">` +
+      `<path d="M0 0L10 5L0 10z" fill="#ffd166"/></marker>`,
+    `</defs>`,
+    `<rect width="820" height="460" fill="#0d3a63"/>`,
+    ...grade,
+    `<rect x="14" y="14" width="792" height="432" fill="none" stroke="#ffffff" stroke-width="2"/>`,
+    `<rect x="21" y="21" width="778" height="418" fill="none" stroke="rgba(255,255,255,0.4)"/>`,
+    `<text x="48" y="58" font-family="monospace" font-size="21" letter-spacing="2" fill="#ffffff">ARA 406 PONTE — OCORRÊNCIAS POR REGRA</text>`,
+    `<text x="48" y="82" font-family="monospace" font-size="12.5" letter-spacing="2" fill="#cfe6ff">EXEMPLO EMBUTIDO · QUADRO DE ESPECIFICAÇÕES · DRY-RUN</text>`,
     barras,
-    `<text x="48" y="428" font-family="monospace" font-size="14" fill="#5a5344">${plano.arquivosAnalisados} arquivos · ${plano.arquivosAlterados} alterados · ${plano.totalOcorrencias} ocorrências · +${plano.linhasAdicionadas} -${plano.linhasRemovidas} linhas (dry-run)</text>`,
+    // cota sob as barras: do zero ao máximo, com setas nas pontas
+    `<line x1="330" y1="392" x2="${330 + 360}" y2="392" stroke="#ffd166" stroke-width="1.5" marker-start="url(#seta)" marker-end="url(#seta)"/>`,
+    `<text x="510" y="386" text-anchor="middle" font-family="monospace" font-size="12" letter-spacing="2" fill="#ffd166" style="paint-order:stroke" stroke="#0d3a63" stroke-width="5">0 — ${maximo} OCORRÊNCIAS</text>`,
+    `<text x="48" y="428" font-family="monospace" font-size="12.5" fill="#cfe6ff">${plano.arquivosAnalisados} arquivos · ${plano.arquivosAlterados} alterados · ${plano.totalOcorrencias} ocorrências · +${plano.linhasAdicionadas} -${plano.linhasRemovidas} linhas (dry-run)</text>`,
+    // carimbo da folha
+    `<g font-family="monospace" font-size="11.5" letter-spacing="1.5">`,
+    `<rect x="618" y="404" width="158" height="34" fill="none" stroke="#ffffff" stroke-width="1.6"/>`,
+    `<line x1="618" y1="421" x2="776" y2="421" stroke="rgba(255,255,255,0.6)"/>`,
+    `<text x="628" y="417" fill="#ffffff">FOLHA 406-G</text>`,
+    `<text x="628" y="434" fill="#cfe6ff">ESCALA 1:406 · REV. B</text>`,
+    `</g>`,
     `</svg>`,
     ``,
   ].join("\n");
