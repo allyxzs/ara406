@@ -1,46 +1,70 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
-<rect width="820" height="460" fill="#f3ecdc"/>
-<rect x="0" y="86" width="820" height="8" fill="#8a6a45"/>
-<rect x="0" y="46" width="820" height="8" fill="#8a6a45"/>
-<line x1="48" y1="86" x2="112" y2="54" stroke="#3c5a78" stroke-width="3"/>
-<line x1="48" y1="54" x2="112" y2="86" stroke="#3c5a78" stroke-width="3"/>
-<line x1="112" y1="86" x2="176" y2="54" stroke="#3c5a78" stroke-width="3"/>
-<line x1="112" y1="54" x2="176" y2="86" stroke="#3c5a78" stroke-width="3"/>
-<line x1="176" y1="86" x2="240" y2="54" stroke="#3c5a78" stroke-width="3"/>
-<line x1="176" y1="54" x2="240" y2="86" stroke="#3c5a78" stroke-width="3"/>
-<line x1="240" y1="86" x2="304" y2="54" stroke="#3c5a78" stroke-width="3"/>
-<line x1="240" y1="54" x2="304" y2="86" stroke="#3c5a78" stroke-width="3"/>
-<line x1="304" y1="86" x2="368" y2="54" stroke="#3c5a78" stroke-width="3"/>
-<line x1="304" y1="54" x2="368" y2="86" stroke="#3c5a78" stroke-width="3"/>
-<line x1="368" y1="86" x2="432" y2="54" stroke="#3c5a78" stroke-width="3"/>
-<line x1="368" y1="54" x2="432" y2="86" stroke="#3c5a78" stroke-width="3"/>
-<line x1="432" y1="86" x2="496" y2="54" stroke="#3c5a78" stroke-width="3"/>
-<line x1="432" y1="54" x2="496" y2="86" stroke="#3c5a78" stroke-width="3"/>
-<line x1="496" y1="86" x2="560" y2="54" stroke="#3c5a78" stroke-width="3"/>
-<line x1="496" y1="54" x2="560" y2="86" stroke="#3c5a78" stroke-width="3"/>
-<line x1="560" y1="86" x2="624" y2="54" stroke="#3c5a78" stroke-width="3"/>
-<line x1="560" y1="54" x2="624" y2="86" stroke="#3c5a78" stroke-width="3"/>
-<line x1="624" y1="86" x2="688" y2="54" stroke="#3c5a78" stroke-width="3"/>
-<line x1="624" y1="54" x2="688" y2="86" stroke="#3c5a78" stroke-width="3"/>
-<line x1="688" y1="86" x2="752" y2="54" stroke="#3c5a78" stroke-width="3"/>
-<line x1="688" y1="54" x2="752" y2="86" stroke="#3c5a78" stroke-width="3"/>
-<line x1="752" y1="86" x2="816" y2="54" stroke="#3c5a78" stroke-width="3"/>
-<line x1="752" y1="54" x2="816" y2="86" stroke="#3c5a78" stroke-width="3"/>
-<text x="48" y="36" font-family="Georgia, serif" font-size="24" fill="#2b2b26">ARA 406 Ponte — ocorrências no exemplo embutido</text>
-<text x="48" y="138" font-family="monospace" font-size="15" fill="#2b2b26">require → import</text>
-<rect x="330" y="118" width="258" height="26" fill="#2f6f6a"/>
-<text x="598" y="138" font-family="monospace" font-size="16" fill="#2b2b26">3</text>
-<text x="48" y="194" font-family="monospace" font-size="15" fill="#2b2b26">var → const/let</text>
-<rect x="330" y="174" width="430" height="26" fill="#b7793c"/>
-<text x="770" y="194" font-family="monospace" font-size="16" fill="#2b2b26">5</text>
-<text x="48" y="250" font-family="monospace" font-size="15" fill="#2b2b26">console → logger</text>
-<rect x="330" y="230" width="430" height="26" fill="#e4572e"/>
-<text x="770" y="250" font-family="monospace" font-size="16" fill="#2b2b26">5</text>
-<text x="48" y="306" font-family="monospace" font-size="15" fill="#2b2b26">renomear API antiga → nova</text>
-<rect x="330" y="286" width="344" height="26" fill="#3c5a78"/>
-<text x="684" y="306" font-family="monospace" font-size="16" fill="#2b2b26">4</text>
-<text x="48" y="362" font-family="monospace" font-size="15" fill="#2b2b26">regra customizável (JSON)</text>
-<rect x="330" y="342" width="0" height="26" fill="#7a6a53"/>
-<text x="340" y="362" font-family="monospace" font-size="16" fill="#2b2b26">0</text>
-<text x="48" y="428" font-family="monospace" font-size="14" fill="#5a5344">2 arquivos · 2 alterados · 17 ocorrências · +19 -17 linhas (dry-run)</text>
+<defs>
+<pattern id="hachura" width="8" height="8" patternTransform="rotate(45)" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="rgba(255,255,255,0.10)"/><line x1="0" y1="0" x2="0" y2="8" stroke="rgba(255,255,255,0.75)" stroke-width="1.6"/></pattern>
+<marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ffd166"/></marker>
+</defs>
+<rect width="820" height="460" fill="#0d3a63"/>
+<line x1="41" y1="0" x2="41" y2="460" stroke="rgba(255,255,255,0.07)"/>
+<line x1="82" y1="0" x2="82" y2="460" stroke="rgba(255,255,255,0.07)"/>
+<line x1="123" y1="0" x2="123" y2="460" stroke="rgba(255,255,255,0.07)"/>
+<line x1="164" y1="0" x2="164" y2="460" stroke="rgba(255,255,255,0.07)"/>
+<line x1="205" y1="0" x2="205" y2="460" stroke="rgba(255,255,255,0.07)"/>
+<line x1="246" y1="0" x2="246" y2="460" stroke="rgba(255,255,255,0.07)"/>
+<line x1="287" y1="0" x2="287" y2="460" stroke="rgba(255,255,255,0.07)"/>
+<line x1="328" y1="0" x2="328" y2="460" stroke="rgba(255,255,255,0.07)"/>
+<line x1="369" y1="0" x2="369" y2="460" stroke="rgba(255,255,255,0.07)"/>
+<line x1="410" y1="0" x2="410" y2="460" stroke="rgba(255,255,255,0.07)"/>
+<line x1="451" y1="0" x2="451" y2="460" stroke="rgba(255,255,255,0.07)"/>
+<line x1="492" y1="0" x2="492" y2="460" stroke="rgba(255,255,255,0.07)"/>
+<line x1="533" y1="0" x2="533" y2="460" stroke="rgba(255,255,255,0.07)"/>
+<line x1="574" y1="0" x2="574" y2="460" stroke="rgba(255,255,255,0.07)"/>
+<line x1="615" y1="0" x2="615" y2="460" stroke="rgba(255,255,255,0.07)"/>
+<line x1="656" y1="0" x2="656" y2="460" stroke="rgba(255,255,255,0.07)"/>
+<line x1="697" y1="0" x2="697" y2="460" stroke="rgba(255,255,255,0.07)"/>
+<line x1="738" y1="0" x2="738" y2="460" stroke="rgba(255,255,255,0.07)"/>
+<line x1="779" y1="0" x2="779" y2="460" stroke="rgba(255,255,255,0.07)"/>
+<line x1="0" y1="41" x2="820" y2="41" stroke="rgba(255,255,255,0.07)"/>
+<line x1="0" y1="82" x2="820" y2="82" stroke="rgba(255,255,255,0.07)"/>
+<line x1="0" y1="123" x2="820" y2="123" stroke="rgba(255,255,255,0.07)"/>
+<line x1="0" y1="164" x2="820" y2="164" stroke="rgba(255,255,255,0.07)"/>
+<line x1="0" y1="205" x2="820" y2="205" stroke="rgba(255,255,255,0.07)"/>
+<line x1="0" y1="246" x2="820" y2="246" stroke="rgba(255,255,255,0.07)"/>
+<line x1="0" y1="287" x2="820" y2="287" stroke="rgba(255,255,255,0.07)"/>
+<line x1="0" y1="328" x2="820" y2="328" stroke="rgba(255,255,255,0.07)"/>
+<line x1="0" y1="369" x2="820" y2="369" stroke="rgba(255,255,255,0.07)"/>
+<line x1="0" y1="410" x2="820" y2="410" stroke="rgba(255,255,255,0.07)"/>
+<line x1="0" y1="451" x2="820" y2="451" stroke="rgba(255,255,255,0.07)"/>
+<rect x="14" y="14" width="792" height="432" fill="none" stroke="#ffffff" stroke-width="2"/>
+<rect x="21" y="21" width="778" height="418" fill="none" stroke="rgba(255,255,255,0.4)"/>
+<text x="48" y="58" font-family="monospace" font-size="21" letter-spacing="2" fill="#ffffff">ARA 406 PONTE — OCORRÊNCIAS POR REGRA</text>
+<text x="48" y="82" font-family="monospace" font-size="12.5" letter-spacing="2" fill="#cfe6ff">EXEMPLO EMBUTIDO · QUADRO DE ESPECIFICAÇÕES · DRY-RUN</text>
+<text x="48" y="133" font-family="monospace" font-size="14" fill="#ffffff">ESP-01 require → import</text>
+<line x1="330" y1="108" x2="330" y2="148" stroke="rgba(255,255,255,0.45)" stroke-dasharray="3 3"/>
+<rect x="330" y="116" width="216" height="24" fill="url(#hachura)" stroke="#ffffff" stroke-width="1.6"/>
+<text x="558" y="134" font-family="monospace" font-size="16" fill="#ffd166">3</text>
+<text x="48" y="185" font-family="monospace" font-size="14" fill="#ffffff">ESP-02 var → const/let</text>
+<line x1="330" y1="160" x2="330" y2="200" stroke="rgba(255,255,255,0.45)" stroke-dasharray="3 3"/>
+<rect x="330" y="168" width="360" height="24" fill="url(#hachura)" stroke="#ffffff" stroke-width="1.6"/>
+<text x="702" y="186" font-family="monospace" font-size="16" fill="#ffd166">5</text>
+<text x="48" y="237" font-family="monospace" font-size="14" fill="#ffffff">ESP-03 console → logger</text>
+<line x1="330" y1="212" x2="330" y2="252" stroke="rgba(255,255,255,0.45)" stroke-dasharray="3 3"/>
+<rect x="330" y="220" width="360" height="24" fill="url(#hachura)" stroke="#ffffff" stroke-width="1.6"/>
+<text x="702" y="238" font-family="monospace" font-size="16" fill="#ffd166">5</text>
+<text x="48" y="289" font-family="monospace" font-size="14" fill="#ffffff">ESP-04 renomear API antiga → nova</text>
+<line x1="330" y1="264" x2="330" y2="304" stroke="rgba(255,255,255,0.45)" stroke-dasharray="3 3"/>
+<rect x="330" y="272" width="288" height="24" fill="url(#hachura)" stroke="#ffffff" stroke-width="1.6"/>
+<text x="630" y="290" font-family="monospace" font-size="16" fill="#ffd166">4</text>
+<text x="48" y="341" font-family="monospace" font-size="14" fill="#ffffff">ESP-05 regra customizável (JSON)</text>
+<line x1="330" y1="316" x2="330" y2="356" stroke="rgba(255,255,255,0.45)" stroke-dasharray="3 3"/>
+<rect x="330" y="324" width="2" height="24" fill="url(#hachura)" stroke="#ffffff" stroke-width="1.6"/>
+<text x="342" y="342" font-family="monospace" font-size="16" fill="#ffd166">0</text>
+<line x1="330" y1="392" x2="690" y2="392" stroke="#ffd166" stroke-width="1.5" marker-start="url(#seta)" marker-end="url(#seta)"/>
+<text x="510" y="386" text-anchor="middle" font-family="monospace" font-size="12" letter-spacing="2" fill="#ffd166" style="paint-order:stroke" stroke="#0d3a63" stroke-width="5">0 — 5 OCORRÊNCIAS</text>
+<text x="48" y="428" font-family="monospace" font-size="12.5" fill="#cfe6ff">2 arquivos · 2 alterados · 17 ocorrências · +19 -17 linhas (dry-run)</text>
+<g font-family="monospace" font-size="11.5" letter-spacing="1.5">
+<rect x="618" y="404" width="158" height="34" fill="none" stroke="#ffffff" stroke-width="1.6"/>
+<line x1="618" y1="421" x2="776" y2="421" stroke="rgba(255,255,255,0.6)"/>
+<text x="628" y="417" fill="#ffffff">FOLHA 406-G</text>
+<text x="628" y="434" fill="#cfe6ff">ESCALA 1:406 · REV. B</text>
+</g>
 </svg>

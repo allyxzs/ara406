@@ -1,22 +1,49 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
-  <rect width="240" height="240" rx="28" fill="#f3ecdc"/>
-  <rect x="0" y="176" width="240" height="64" fill="#2f6f6a"/>
-  <path d="M0 196 q30 -12 60 0 t60 0 t60 0 t60 0" fill="none" stroke="#f3ecdc" stroke-width="4" opacity="0.7"/>
-  <path d="M0 218 q30 -12 60 0 t60 0 t60 0 t60 0" fill="none" stroke="#f3ecdc" stroke-width="4" opacity="0.45"/>
-  <rect x="18" y="128" width="204" height="14" fill="#b7793c"/>
-  <rect x="18" y="128" width="204" height="4" fill="#8a6a45"/>
-  <g stroke="#3c5a78" stroke-width="7" stroke-linecap="round">
-    <line x1="30" y1="128" x2="30" y2="58"/>
-    <line x1="210" y1="128" x2="210" y2="58"/>
-    <line x1="30" y1="58" x2="210" y2="58"/>
-    <line x1="30" y1="128" x2="90" y2="58"/>
-    <line x1="90" y1="128" x2="30" y2="58"/>
-    <line x1="90" y1="128" x2="150" y2="58"/>
-    <line x1="150" y1="128" x2="90" y2="58"/>
-    <line x1="150" y1="128" x2="210" y2="58"/>
-    <line x1="210" y1="128" x2="150" y2="58"/>
+  <defs>
+    <pattern id="hachura" width="7" height="7" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="rgba(255,255,255,0.08)"/>
+      <line x1="0" y1="0" x2="0" y2="7" stroke="rgba(255,255,255,0.55)" stroke-width="1.2"/>
+    </pattern>
+    <marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#ffd166"/>
+    </marker>
+  </defs>
+  <rect width="240" height="240" fill="#0d3a63"/>
+  <g stroke="rgba(255,255,255,0.10)">
+    <line x1="40" y1="0" x2="40" y2="240"/><line x1="80" y1="0" x2="80" y2="240"/>
+    <line x1="120" y1="0" x2="120" y2="240"/><line x1="160" y1="0" x2="160" y2="240"/>
+    <line x1="200" y1="0" x2="200" y2="240"/>
+    <line x1="0" y1="40" x2="240" y2="40"/><line x1="0" y1="80" x2="240" y2="80"/>
+    <line x1="0" y1="120" x2="240" y2="120"/><line x1="0" y1="160" x2="240" y2="160"/>
+    <line x1="0" y1="200" x2="240" y2="200"/>
   </g>
-  <circle cx="30" cy="58" r="8" fill="#e4572e"/>
-  <circle cx="210" cy="58" r="8" fill="#e4572e"/>
-  <text x="120" y="36" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#2b2b26">406</text>
+  <rect x="10" y="10" width="220" height="220" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <rect x="16" y="16" width="208" height="208" fill="none" stroke="rgba(255,255,255,0.4)"/>
+  <!-- cota do vão -->
+  <line x1="52" y1="52" x2="188" y2="52" stroke="#ffd166" stroke-width="1.6" marker-start="url(#seta)" marker-end="url(#seta)"/>
+  <text x="120" y="46" text-anchor="middle" font-family="monospace" font-size="19" letter-spacing="3" fill="#ffffff" style="paint-order:stroke" stroke="#0d3a63" stroke-width="6">406</text>
+  <!-- treliça e tabuleiro -->
+  <g stroke="#ffffff" fill="none">
+    <line x1="34" y1="86" x2="206" y2="86" stroke-width="2.2"/>
+    <line x1="24" y1="128" x2="216" y2="128" stroke-width="3.2"/>
+    <line x1="24" y1="136" x2="216" y2="136" stroke-width="1.4"/>
+  </g>
+  <g stroke="rgba(255,255,255,0.85)" stroke-width="1.6">
+    <line x1="34" y1="86" x2="34" y2="128"/><line x1="77" y1="86" x2="77" y2="128"/>
+    <line x1="120" y1="86" x2="120" y2="128"/><line x1="163" y1="86" x2="163" y2="128"/>
+    <line x1="206" y1="86" x2="206" y2="128"/>
+    <line x1="34" y1="128" x2="77" y2="86"/><line x1="77" y1="128" x2="120" y2="86"/>
+    <line x1="120" y1="128" x2="163" y2="86"/><line x1="163" y1="128" x2="206" y2="86"/>
+  </g>
+  <!-- cabeceiras hachuradas e rio -->
+  <g fill="url(#hachura)" stroke="#ffffff" stroke-width="1.8">
+    <path d="M24 136 L52 136 L52 188 L24 188 Z"/>
+    <path d="M188 136 L216 136 L216 188 L188 188 Z"/>
+  </g>
+  <g stroke="#ffffff" stroke-width="1.8">
+    <line x1="112" y1="136" x2="112" y2="192"/><line x1="128" y1="136" x2="128" y2="192"/>
+    <line x1="102" y1="192" x2="138" y2="192"/>
+  </g>
+  <path d="M52 172 q17 -7 34 0 t34 0 t34 0 t34 0" fill="none" stroke="#9fd0ff" stroke-width="2"/>
+  <text x="120" y="216" text-anchor="middle" font-family="monospace" font-size="11" letter-spacing="2.5" fill="#cfe6ff">FOLHA 406-A · 1:406</text>
 </svg>

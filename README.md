@@ -1,10 +1,10 @@
-<p align="center"><img src="logo.svg" width="140" alt="Logo do ARA 406 Ponte: treliça de aço sobre o rio"></p>
+<p align="center"><img src="logo.svg" width="140" alt="Logo do ARA 406 Ponte: elevação da ponte em linhas brancas sobre cópia heliográfica azul, com cota do vão"></p>
 
 # ARA 406 Ponte
 
 **Da margem velha à nova, sem molhar os pés.**
 
-![Demo do ARA 406 Ponte: o diff aparece tábua a tábua entre a margem velha e a nova](demo.gif)
+![Demo do ARA 406 Ponte: a prancha heliográfica desenha a treliça, o código legado entra no Detalhe A e o diff surge no Detalhe B](demo.gif)
 
 Codemods e migração de APIs **100% locais**: a Ponte lê o seu código legado,
 mostra o **diff unificado antes de tocar em qualquer arquivo** (dry-run é o
@@ -13,7 +13,7 @@ backup do original. Sem rede, sem conta, sem mandar código para a nuvem.
 
 Família ARA 4xx: ferramentas de dev locais e privadas, um especialista por número.
 
-![Interface web do ARA 406 Ponte: margem velha, tabuleiro de madeira e margem nova com diff](print.png)
+![Interface web do ARA 406 Ponte: prancha heliográfica azul com elevação cotada da ponte, Detalhe A (margem velha), Detalhe B (margem nova) e carimbo de folha](print.png)
 
 ## O que ela faz
 
@@ -54,7 +54,7 @@ A demo roda sobre dois arquivos legados embutidos (`src/legado.js` e
 - rodar a Ponte de novo sobre o resultado encontra **0 ocorrências**
   (a travessia é idempotente no exemplo — há teste disso).
 
-![Gráfico de ocorrências por regra no exemplo embutido](grafico.svg)
+![Gráfico de ocorrências por regra no exemplo embutido, em prancha heliográfica com barras hachuradas e cota](grafico.svg)
 
 ## Como rodar
 
@@ -95,11 +95,19 @@ a própria `.ara406-backup`.
 
 ## Interface web
 
-`./bin/ara406 serve` sobe a obra em **http://127.0.0.1:4060** — só localhost.
-Tema ponte/andaime: treliça de aço no topo, margem velha à esquerda, tabuleiro
-de tábuas no meio, margem nova com o diff colorido à direita. Dá para ligar e
-desligar regras, carregar o exemplo, planejar (dry-run), copiar o resultado e
-aplicar no código colado digitando `APLICAR` na confirmação.
+`./bin/ara406 serve` sobe a prancha em **http://127.0.0.1:4060** — só localhost.
+A interface é uma **prancha heliográfica de projeto de ponte**: cópia azul com
+grade fina, linhas brancas, moldura dupla com marcas de registro e escala
+gráfica 1:406. No topo, a **elevação da ponte** (cabeceiras hachuradas das
+margens velha e nova, treliça, tabuleiro, pilares e leito do rio) traz
+**cotas vivas** — o vão livre mostra as ocorrências do último plano e a cota
+vertical, as linhas +/−. As regras viram um **quadro de especificações**
+(ESP-01…ESP-05), o código legado entra no **Detalhe A** e o diff no
+**Detalhe B**, separados pela cota vertical da travessia; embaixo ficam a
+memória de cálculo, as notas gerais, o carimbo "DRY-RUN POR PADRÃO" e o
+carimbo da folha (folha 406-A, escala, revisão). Dá para ligar e desligar
+regras, carregar o exemplo, planejar (dry-run), copiar o resultado e aplicar
+no código colado digitando `APLICAR` na confirmação.
 
 ## API JSON
 
