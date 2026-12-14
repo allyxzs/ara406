@@ -1,0 +1,24 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Tornar o lançador executável
+        run: chmod +x bin/ara406
+      - name: Testes (node:test, zero dependências)
+        run: make test
+      - name: Demo determinística
+        run: ./bin/ara406 demo
+      - name: Gráfico gerado confere byte a byte
+        run: |
+          make grafico
+          git diff --exit-code -- grafico.svg
