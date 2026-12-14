@@ -1,0 +1,1 @@
+{"custom":{"buscar":"TODO_LEGADO","nome":"limpar-marcador-legado","substituir":"TODO"},"loggerImport":"import { logger } from \"./logger.js\";","renomear":{"buscarDadosV1":"buscarDados","criarClienteLegado":"criarCliente"}}

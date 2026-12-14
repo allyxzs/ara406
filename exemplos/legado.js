@@ -1,0 +1,12 @@
+const fs = require('node:fs');
+const { join } = require('node:path');
+var porta = 4060;
+var tentativas = 0;
+tentativas = tentativas + 1;
+var apelido;
+console.log('subindo na porta', porta);
+console.warn('tentativa', tentativas);
+const dados = buscarDadosV1(join('dados', 'clientes.json'));
+const cliente = criarClienteLegado(dados);
+enviarEmailAntigo(cliente.email, 'bem-vindo');
+console.error('falhou', apelido);
